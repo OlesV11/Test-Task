@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+input, button {
+  font-size: 16px;
+  padding: 5px;
+}
+
+#textDisplay {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  min-height: 40px;
+  position: relative;
+}
+
+.char {
+  display: inline-block;
+  padding: 2px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.char.selected {
+  background-color: yellow;
+}
+
+.selection-rect {
+  position: absolute;
+  border: 1px dashed #333;
+  background-color: rgba(173, 216, 230, 0.3);
+  pointer-events: none;
+}
